@@ -7,7 +7,7 @@ I build Python evaluation workflows, AI agent prototypes, and numerical simulati
 | Project | What it demonstrates | Evidence |
 |---|---|---|
 | [Numerical Claim Evidence Binding](https://github.com/Hashirigaki/numerical-claim-evidence-binding) | Python evaluation and error analysis for linking numerical claims to official statistical tables. Complete links increased from 10/44 to 35/44 on the frozen in-sample set. | [Report (PDF)](https://github.com/Hashirigaki/numerical-claim-evidence-binding/blob/main/reproducibility/report/Apart_Epistemics_Track2_Hashirigaki_Final.pdf) · [Reproduction guide](https://github.com/Hashirigaki/numerical-claim-evidence-binding#reproducibility-materials) |
-| [Appointment Agent](https://github.com/Hashirigaki/appointment-agent-google) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent-google#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent-google/tree/main/tests) |
+| [Appointment Agent](https://github.com/Hashirigaki/appointment-agent) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent/tree/main/tests) |
 | [Collective Misalignment Dynamics](https://github.com/Hashirigaki/collective-misalignment-dynamics) | Python oscillator and programmed-agent experiments on finite-time dynamics and error persistence after correction. | [Results](https://github.com/Hashirigaki/collective-misalignment-dynamics#archived-measurements) · [Reproduction guide](https://github.com/Hashirigaki/collective-misalignment-dynamics/blob/main/docs/REPRODUCIBILITY.md) |
 
 ## Computational & Cognitive Dynamics
@@ -34,11 +34,11 @@ These are established models. Their separate artifacts will be linked after revi
 
 ## Applied AI Agents
 
-### [Appointment Agent](https://github.com/Hashirigaki/appointment-agent-google)
+### [Appointment Agent](https://github.com/Hashirigaki/appointment-agent)
 
 An ontology-based appointment workflow using Google ADK, Gemini, and JSON or Firestore state storage. The workflow records its progress and pauses for human slot approval before confirmation. Provider responses are mocked; the prototype makes no real bookings.
 
-[Setup and runnable demo](https://github.com/Hashirigaki/appointment-agent-google#local-setup) · [Demo walkthrough](https://github.com/Hashirigaki/appointment-agent-google/blob/main/docs/demo-script.md)
+[Setup and runnable demo](https://github.com/Hashirigaki/appointment-agent#local-setup) · [Demo walkthrough](https://github.com/Hashirigaki/appointment-agent/blob/main/docs/demo-script.md)
 
 ### [CommonThread](https://github.com/Hashirigaki/commonthread-webmcp)
 
@@ -48,11 +48,11 @@ A shared workspace where humans and agents can read and contribute to the same p
 
 ## Developer Tools
 
-### [ContextGate](https://github.com/Hashirigaki/contextgate-datahub-agent)
+### [ContextGate](https://github.com/Hashirigaki/contextgate)
 
 A deterministic prototype for deciding whether metadata context should be allowed, blocked, or reviewed. Fixture Replay Mode writes decision receipts and verifies them by reading them back. Live DataHub integration is future work; the implemented replay uses no LLM or external service.
 
-[CLI and setup](https://github.com/Hashirigaki/contextgate-datahub-agent#cli) · [Replay evidence](https://github.com/Hashirigaki/contextgate-datahub-agent/blob/main/docs/evidence/fixture-replay.md)
+[CLI and setup](https://github.com/Hashirigaki/contextgate#cli) · [Replay evidence](https://github.com/Hashirigaki/contextgate/blob/main/docs/evidence/fixture-replay.md)
 
 ## Working approach
 
