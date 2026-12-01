@@ -1,10 +1,14 @@
 # Hashirigaki Lab
 
-**Exploring cognitive dynamics and building inspectable AI workflows.**
+I build Python evaluation workflows, AI agent prototypes, and numerical simulations. The projects below include source code, runnable examples or archived results, and the scope of their verification.
 
-I work on computational approaches to memory and cognition, and on practical tools that help humans and AI agents work together. My interests include state-space models, chaotic dynamical systems, nonlinear analysis, network structure, and synchronization.
+## Selected projects
 
-This portfolio separates conceptual simulations, implemented prototypes, and work awaiting a public release. Each project states what it currently demonstrates and how to inspect or reproduce it.
+| Project | What it demonstrates | Evidence |
+|---|---|---|
+| [Numerical Claim Evidence Binding](https://github.com/Hashirigaki/numerical-claim-evidence-binding) | Python evaluation and error analysis for linking numerical claims to official statistical tables. Complete links increased from 10/44 to 35/44 on the frozen in-sample set. | [Report (PDF)](https://github.com/Hashirigaki/numerical-claim-evidence-binding/blob/main/reproducibility/report/Apart_Epistemics_Track2_Hashirigaki_Final.pdf) · [Reproduction guide](https://github.com/Hashirigaki/numerical-claim-evidence-binding#reproducibility-materials) |
+| [Appointment Agent](https://github.com/Hashirigaki/appointment-agent-google) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent-google#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent-google/tree/main/tests) |
+| [Collective Misalignment Dynamics](https://github.com/Hashirigaki/collective-misalignment-dynamics) | Python oscillator and programmed-agent experiments on finite-time dynamics and error persistence after correction. | [Results](https://github.com/Hashirigaki/collective-misalignment-dynamics#archived-measurements) · [Reproduction guide](https://github.com/Hashirigaki/collective-misalignment-dynamics/blob/main/docs/REPRODUCIBILITY.md) |
 
 ## Computational & Cognitive Dynamics
 
