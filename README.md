@@ -1,5 +1,15 @@
 # Hashirigaki Lab
 
+### From Cooperation to Collective Misalignment
+
+**Publication Status: Temporarily Withheld Pending Safety Review**
+
+The full paper, experimental results, data, and implementation are temporarily withheld from public access pending completion of the information-hazard review conducted by Apart Research.
+
+Full publication is planned once the review is complete and public release is cleared.
+
+---
+
 I build Python evaluation workflows, AI agent prototypes, and numerical simulations. The projects below include source code, runnable examples or archived results, and the scope of their verification.
 
 ## Selected projects
