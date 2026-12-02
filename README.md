@@ -8,6 +8,7 @@ I build Python evaluation workflows, AI agent prototypes, and numerical simulati
 |---|---|---|
 | [Numerical Claim Evidence Binding](https://github.com/Hashirigaki/numerical-claim-evidence-binding) | Python evaluation and error analysis for linking numerical claims to official statistical tables. Complete links increased from 10/44 to 35/44 on the frozen in-sample set. | [Report (PDF)](https://github.com/Hashirigaki/numerical-claim-evidence-binding/blob/main/reproducibility/report/Apart_Epistemics_Track2_Hashirigaki_Final.pdf) · [Reproduction guide](https://github.com/Hashirigaki/numerical-claim-evidence-binding#reproducibility-materials) |
 | [Appointment Agent](https://github.com/Hashirigaki/appointment-agent) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent/tree/main/tests) |
+| [Collective Misalignment Dynamics](https://github.com/Hashirigaki/collective-misalignment-dynamics) | Python oscillator and programmed-agent experiments on finite-time dynamics and error persistence after correction. | [Results](https://github.com/Hashirigaki/collective-misalignment-dynamics#archived-measurements) · [Reproduction guide](https://github.com/Hashirigaki/collective-misalignment-dynamics/blob/main/docs/REPRODUCIBILITY.md) |
 
 ## Computational & Cognitive Dynamics
 
