@@ -35,11 +35,11 @@ How can the shape of a state space influence dispersion, movement between potent
 
 | Model | Question | Current portfolio status |
 |---|---|---|
-| Barabási–Albert Network Modeling (April–May 2026) | How do inter-cluster connections affect betweenness centrality in scale-free networks? | Exploratory network generation, structural analysis and bridge-count experiments; source review and public release pending. |
+| [Barabási–Albert Network Modeling](https://github.com/Hashirigaki/scale-free-network-dynamics) (April–May 2026) | How do inter-cluster connections affect betweenness centrality in scale-free networks? | Public reproduction package for the exploratory bridge sweep, with code, figures, and comparison against the May 2026 log. |
 | FitzHugh–Nagumo | How do simple excitable units produce pulses and recovery? | Prior visualization work reported; source review and public release pending. |
 | Kuramoto Model | How do interacting oscillators become synchronized? | Prior visualization work reported; source review and public release pending. |
 
-These are established models. Their separate artifacts will be linked after review; they are not included in the FDR release.
+These are established models. The Barabási–Albert bridge sweep is available in its own repository. The other artifacts will be linked after review.
 
 ## Applied AI Agents
 
