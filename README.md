@@ -18,7 +18,6 @@ I build Python evaluation workflows, AI agent prototypes, and numerical simulati
 |---|---|---|
 | [Numerical Claim Evidence Binding](https://github.com/Hashirigaki/numerical-claim-evidence-binding) | Python evaluation and error analysis for linking numerical claims to official statistical tables. Complete links increased from 10/44 to 35/44 on the frozen in-sample set. | [Report (PDF)](https://github.com/Hashirigaki/numerical-claim-evidence-binding/blob/main/reproducibility/report/Apart_Epistemics_Track2_Hashirigaki_Final.pdf) · [Reproduction guide](https://github.com/Hashirigaki/numerical-claim-evidence-binding#reproducibility-materials) |
 | [Appointment Agent](https://github.com/Hashirigaki/appointment-agent) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent/tree/main/tests) |
-| [Collective Misalignment Dynamics](https://github.com/Hashirigaki/collective-misalignment-dynamics) | Python oscillator and programmed-agent experiments on finite-time dynamics and error persistence after correction. | [Results](https://github.com/Hashirigaki/collective-misalignment-dynamics#archived-measurements) · [Reproduction guide](https://github.com/Hashirigaki/collective-misalignment-dynamics/blob/main/docs/REPRODUCIBILITY.md) |
 
 ## Computational & Cognitive Dynamics
 
@@ -36,7 +35,7 @@ How can the shape of a state space influence dispersion, movement between potent
 
 | Model | Question | Current portfolio status |
 |---|---|---|
-| Barabási–Albert Network Modeling | How can preferential attachment produce heterogeneous network structure? | Existing code reported; source review and public release pending. |
+| Barabási–Albert Network Modeling (April–May 2026) | How do inter-cluster connections affect betweenness centrality in scale-free networks? | Exploratory network generation, structural analysis and bridge-count experiments; source review and public release pending. |
 | FitzHugh–Nagumo | How do simple excitable units produce pulses and recovery? | Prior visualization work reported; source review and public release pending. |
 | Kuramoto Model | How do interacting oscillators become synchronized? | Prior visualization work reported; source review and public release pending. |
 
@@ -70,4 +69,4 @@ A deterministic prototype for deciding whether metadata context should be allowe
 - **Traceability:** inspectable state, decisions, and human intervention.
 - **Research transparency:** clear separation between a visual illustration and empirical evidence.
 
-**Tools:** Python, NumPy, Matplotlib, Jupyter, JavaScript / Node.js, WebMCP, Google ADK, and Firestore.
+**Tools:** Python, NumPy, SciPy, NetworkX, Matplotlib, Jupyter / Google Colab, JavaScript / Node.js, WebMCP, Google ADK, and Firestore.
