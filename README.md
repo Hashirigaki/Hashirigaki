@@ -16,7 +16,7 @@ I build Python evaluation workflows, AI agent prototypes, and numerical simulati
 
 | Project | What it demonstrates | Evidence |
 |---|---|---|
-| [Numerical Claim Evidence Binding](https://github.com/Hashirigaki/numerical-claim-evidence-binding) | Python evaluation and error analysis for linking numerical claims to official statistical tables. Complete links increased from 10/44 to 35/44 on the frozen in-sample set. | [Report (PDF)](https://github.com/Hashirigaki/numerical-claim-evidence-binding/blob/main/reproducibility/report/Apart_Epistemics_Track2_Hashirigaki_Final.pdf) · [Reproduction guide](https://github.com/Hashirigaki/numerical-claim-evidence-binding#reproducibility-materials) |
+| Numerical Claim Evidence Binding | Submitted to the Apart Research AI × Epistemics Research Sprint. The report, results, and code are temporarily withheld pending completion of the information-hazard review. | Not publicly available during review. |
 | [Appointment Agent](https://github.com/Hashirigaki/appointment-agent) | Ontology-based scheduling PoC with Google ADK, Gemini, deterministic state transitions, and explicit human approval. | [Local demo](https://github.com/Hashirigaki/appointment-agent#local-setup) · [Workflow tests](https://github.com/Hashirigaki/appointment-agent/tree/main/tests) |
 
 ## Computational & Cognitive Dynamics
